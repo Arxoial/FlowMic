@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FlowMic</string>
+    <string name="accessibility_service_description">Allows FlowMic to automatically insert your dictated text directly into the focused input box above Gboard across any app. FlowMic never logs or stores your keystrokes.</string>
+    <string name="notification_channel_name">Floating Dictation Pill</string>
+    <string name="notification_channel_description">Keeps FlowMic lightweight voice dictation ready above Gboard in the background.</string>
+    <string name="notification_title_ready">FlowMic ready above Gboard</string>
+    <string name="notification_title_listening">FlowMic listening…</string>
+    <string name="notification_title_processing">FlowMic transcribing with Groq…</string>
+    <string name="notification_action_stop">Stop Pill</string>
+    <string name="notification_action_open">Open Studio</string>
+</resources>

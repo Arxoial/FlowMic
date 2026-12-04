@@ -1,0 +1,6 @@
+{
+  "name": "FlowMic",
+  "description": "Lightweight floating voice dictation studio with Groq Whisper transcription, smart AI polish, auto-insertion above Gboard, and Gemini fact-check and deep refinement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
